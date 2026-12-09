@@ -28,6 +28,7 @@ GEO ersetzt SEO nicht. Eine Seite, die nicht rankt, wird auch nicht zitiert.
 |---|---|
 | [generative-engine-optimization-de](https://github.com/taismo-gmbh/generative-engine-optimization-de) | GEO-Handbuch für den deutschen Markt: Prüfkatalog, Glossar, Schema-Vorlagen, Messmethodik |
 | [geo-schema-checker](https://github.com/taismo-gmbh/geo-schema-checker) | Chrome-Erweiterung GEO & Schema Checker: Schema-Graph, Entitätssignale und KI-Lesbarkeit einer Seite mit einem Klick, geprüft lokal im Browser ([Chrome Web Store](https://chromewebstore.google.com/detail/geo-schema-checker-by-tai/nmddlaafhlfldaiccalieibgelmdddgn)) |
+| [geode](https://github.com/taismo-gmbh/geode) | GEODE, kostenloses WordPress-Plugin für SEO und GEO: ein zusammenhängender JSON-LD-Graph, llms.txt, Sitemaps, Steuerung von KI-Crawlern, Weiterleitungen und ein MCP-Server für KI-Agenten ([WordPress.org](https://wordpress.org/plugins/geode/)) |
 
 Weitere folgen. Was hier erscheint, wird gepflegt oder archiviert, nicht liegengelassen.
 
